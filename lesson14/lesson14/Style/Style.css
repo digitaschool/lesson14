@@ -1,0 +1,57 @@
+article p{
+    background: red;
+    color: white;
+    padding: 20px;
+}
+article > p{
+    background: purple;
+}
+article ~ p{
+    background: blue;
+    color: white;
+    padding: 20px;
+}
+article + p{
+    background: orange;
+}
+/* input:in-range{
+    border: 3px solid green;
+}
+input:out-of-range{
+    border: 3px solid red;
+} */
+input:required{
+    background-color: aquamarine;
+}
+input:focus{
+    background-color: yellow;
+}
+
+span:first-of-type{
+    background: black;
+    padding: 20px;
+    color: white;
+}
+input:invalid{
+    border: 2px solid red;
+
+}
+input:valid{
+    border: 2px solid green;
+}
+#L::first-line{
+ color: blueviolet;
+}
+#L::first-letter{
+    font-size: 40px;
+}
+/* h4::before{
+    content: url(../4k-tech-twtykjtj0sv4hi62.jpg);
+} */
+::selection{
+    color: white;
+    background: blue;
+}
+div{
+    opacity: 0.3;
+}
